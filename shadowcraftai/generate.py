@@ -4,10 +4,10 @@ from .model import ShadowcraftTransformer
 from .tokenizer import CharTokenizer
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate text with ShadowcraftAI")
+    parser = argparse.ArgumentParser(description="Generate a reply with ShadowcraftAI")
     parser.add_argument("--prompt", default="Cześć")
-    parser.add_argument("--tokens", type=int, default=250)
-    parser.add_argument("--temperature", type=float, default=0.8)
+    parser.add_argument("--tokens", type=int, default=220)
+    parser.add_argument("--temperature", type=float, default=0.75)
     parser.add_argument("--checkpoint", default="checkpoints/shadowcraftai.pt")
     args = parser.parse_args()
 
@@ -26,12 +26,15 @@ def main():
     model.load_state_dict(ckpt["model"])
     model.eval()
 
-    safe_prompt = "".join(ch for ch in args.prompt if ch in tokenizer.stoi)
-    if not safe_prompt:
-        safe_prompt = tokenizer.chars[0]
-    idx = torch.tensor([tokenizer.encode(safe_prompt)], dtype=torch.long, device=device)
+    prompt = f"### Użytkownik:\\n{args.prompt.strip()}\\n### ShadowcraftAI:\\n"
+    unknown = sorted(set(prompt) - set(tokenizer.stoi))
+    if unknown:
+        print("Pytanie zawiera znaki spoza słownika modelu: " + repr(unknown))
+        return
+    idx = torch.tensor([tokenizer.encode(prompt)], dtype=torch.long, device=device)
     output = model.generate(idx, args.tokens, args.temperature)[0].tolist()
-    print(tokenizer.decode(output))
+    generated = tokenizer.decode(output)
+    print(generated[len(prompt):].split("### Użytkownik:", 1)[0].strip())
 
 if __name__ == "__main__":
     main()
