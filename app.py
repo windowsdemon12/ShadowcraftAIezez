@@ -5,48 +5,50 @@ import streamlit as st
 
 st.set_page_config(page_title="ShadowcraftAI", page_icon="🧠", layout="centered")
 st.title("🧠 ShadowcraftAI")
-st.caption("Twój eksperymentalny asystent AI — wersja 0.6 Smart Upgrade.")
+st.caption("Wersja 0.7 — odpowiedzi oparte na bazie wiedzy, bez losowego bełkotu.")
+
 checkpoint = Path("checkpoints/shadowcraftai.pt")
 left, right = st.columns(2)
 with left:
-    st.metric("Model", "Transformer 0.6")
+    st.metric("Silnik rozmowy", "Knowledge RAG")
 with right:
-    st.metric("Checkpoint", "Gotowy" if checkpoint.exists() else "Brak")
+    st.metric("Transformer", "Wytrenowany" if checkpoint.exists() else "Eksperymentalny")
 
-st.subheader("1. Trening")
-st.write("Kliknij przycisk, aby nauczyć model na rozszerzonym zbiorze danych.")
-if st.button("▶️ Uruchom trening", type="primary", use_container_width=True):
+st.subheader("Porozmawiaj z ShadowcraftAI")
+st.write("Wpisz pytanie. Asystent wyszuka najlepiej pasującą odpowiedź w swojej bazie wiedzy.")
+prompt = st.text_input("Twoja wiadomość", value="Cześć! Kim jesteś?")
+if st.button("Wyślij", type="primary", use_container_width=True):
+    if not prompt.strip():
+        st.warning("Najpierw wpisz pytanie.")
+    else:
+        try:
+            with st.spinner("Analizuję pytanie i przeszukuję bazę wiedzy..."):
+                result = subprocess.run(
+                    [sys.executable, "-m", "shadowcraftai.generate", "--prompt", prompt],
+                    capture_output=True, text=True, timeout=30)
+            if result.returncode == 0:
+                st.markdown("**ShadowcraftAI:**")
+                st.write(result.stdout.strip())
+            else:
+                st.error("Wystąpił błąd.")
+                st.code((result.stdout + "\n" + result.stderr)[-6000:])
+        except subprocess.TimeoutExpired:
+            st.error("Odpowiedź przekroczyła limit czasu.")
+
+st.divider()
+st.subheader("Trening własnego Transformera")
+st.caption("To osobny eksperyment badawczy. Trening nie zmienia jeszcze odpowiedzi z bazy wiedzy — nie będziemy udawać, że mały model znakowy potrafi już prowadzić rozmowę.")
+if st.button("▶️ Uruchom trening Transformera", use_container_width=True):
     try:
-        with st.spinner("ShadowcraftAI uczy się..."):
+        with st.spinner("Trwa trening eksperymentalnego modelu..."):
             result = subprocess.run([sys.executable, "-m", "shadowcraftai.train"],
                                     capture_output=True, text=True, timeout=1800)
         if result.returncode == 0:
-            st.success("Trening zakończony. Zapisano najlepszy checkpoint.")
+            st.success("Trening zakończony. Zapisano checkpoint.")
         else:
-            st.error("Trening nie powiódł się. Szczegóły poniżej.")
-        st.code((result.stdout + "\n" + result.stderr)[-12000:] or "Brak komunikatu.")
+            st.error("Trening nie powiódł się.")
+        st.code((result.stdout + "\n" + result.stderr)[-10000:] or "Brak komunikatu.")
     except subprocess.TimeoutExpired:
         st.error("Trening przekroczył limit czasu hostingu.")
 
-st.divider()
-st.subheader("2. Porozmawiaj z ShadowcraftAI")
-prompt = st.text_input("Twoja wiadomość", value="Cześć! Kim jesteś?")
-tokens = st.slider("Maksymalna długość odpowiedzi", 30, 240, 120)
-if st.button("Generuj odpowiedź", use_container_width=True):
-    if not checkpoint.exists():
-        st.warning("Najpierw uruchom trening.")
-    else:
-        try:
-            with st.spinner("ShadowcraftAI przygotowuje odpowiedź..."):
-                result = subprocess.run(
-                    [sys.executable, "-m", "shadowcraftai.generate", "--prompt", prompt,
-                     "--tokens", str(tokens)],
-                    capture_output=True, text=True, timeout=120)
-            if result.returncode == 0:
-                st.text_area("Odpowiedź ShadowcraftAI", result.stdout, height=220)
-            else:
-                st.error("Nie udało się wygenerować odpowiedzi.")
-                st.code((result.stdout + "\n" + result.stderr)[-8000:])
-        except subprocess.TimeoutExpired:
-            st.error("Generowanie przekroczyło limit czasu.")
-st.caption("To nadal mały model edukacyjny. Większy zbiór danych i lepszy trening pomagają, ale nie gwarantują poprawnych odpowiedzi.")
+st.caption("Baza wiedzy jest ograniczona. Gdy nie ma pewnej odpowiedzi, ShadowcraftAI powinno to jasno powiedzieć.")
