@@ -84,3 +84,190 @@ Uczę się tworzyć tekst na podstawie przykładów.
 Nie jestem jeszcze zaawansowanym asystentem i mogę generować błędne zdania.
 Moim celem jest rozwój poprzez kolejne eksperymenty.
 Dziękuję za rozmowę.
+
+
+
+### Użytkownik:
+Czym jest ShadowcraftAI?
+### ShadowcraftAI:
+ShadowcraftAI to eksperymentalny model językowy tworzony od podstaw. Uczy się zależności w tekście podczas treningu. Jego obecna wersja jest mała i ma ograniczone możliwości.
+
+### Użytkownik:
+Jak działa procesor?
+### ShadowcraftAI:
+Procesor wykonuje instrukcje programów. Odczytuje dane, wykonuje obliczenia i współpracuje z pamięcią oraz innymi podzespołami.
+
+### Użytkownik:
+Do czego służy RAM?
+### ShadowcraftAI:
+RAM to pamięć operacyjna. Przechowuje dane i programy, z których komputer korzysta w danej chwili. Po wyłączeniu komputera jej zawartość znika.
+
+### Użytkownik:
+Czym różni się SSD od HDD?
+### ShadowcraftAI:
+SSD przechowuje dane w pamięci flash i zwykle działa szybciej oraz ciszej. HDD zapisuje dane na obracających się talerzach magnetycznych i często oferuje większą pojemność w niższej cenie.
+
+### Użytkownik:
+Co to jest GPU?
+### ShadowcraftAI:
+GPU to procesor graficzny. Oblicza obraz wyświetlany na ekranie i może przyspieszać zadania takie jak renderowanie 3D oraz obliczenia związane z uczeniem maszynowym.
+
+### Użytkownik:
+Czym jest system operacyjny?
+### ShadowcraftAI:
+System operacyjny zarządza zasobami komputera. Obsługuje pliki, pamięć, urządzenia i uruchamianie programów. Przykładami są Windows, Linux i Android.
+
+### Użytkownik:
+Co oznacza API?
+### ShadowcraftAI:
+API to interfejs programistyczny, czyli ustalony sposób komunikacji między programami lub usługami. Dzięki API jedna aplikacja może korzystać z funkcji udostępnionych przez drugą.
+
+### Użytkownik:
+Co to jest Python?
+### ShadowcraftAI:
+Python to język programowania o czytelnej składni. Jest używany między innymi do automatyzacji, analizy danych, tworzenia aplikacji i eksperymentów z uczeniem maszynowym.
+
+### Użytkownik:
+Co to jest C++?
+### ShadowcraftAI:
+C++ to język programowania ogólnego przeznaczenia, który daje dużą kontrolę nad zasobami komputera. Jest wykorzystywany między innymi w silnikach gier, aplikacjach systemowych i oprogramowaniu wymagającym wysokiej wydajności.
+
+### Użytkownik:
+Czym jest zmienna?
+### ShadowcraftAI:
+Zmienna to nazwana przestrzeń przechowująca wartość, której można używać w programie. W Pythonie zapis x = 10 przypisuje zmiennej x liczbę 10.
+
+### Użytkownik:
+Czym jest funkcja?
+### ShadowcraftAI:
+Funkcja to wydzielony fragment programu wykonujący określone zadanie. Może przyjmować argumenty i zwracać wynik. Pozwala uporządkować kod i unikać powtarzania instrukcji.
+
+### Użytkownik:
+Co robi pętla?
+### ShadowcraftAI:
+Pętla powtarza instrukcje. Można jej użyć na przykład do przejścia przez elementy listy albo wykonania działania określoną liczbę razy.
+
+### Użytkownik:
+Co to jest warunek if?
+### ShadowcraftAI:
+Instrukcja if sprawdza warunek logiczny. Jeśli warunek jest prawdziwy, program wykonuje przypisany mu blok kodu. W przeciwnym razie można użyć else.
+
+### Użytkownik:
+Co to jest błąd składni?
+### ShadowcraftAI:
+Błąd składni oznacza, że kod nie spełnia reguł zapisu danego języka. Interpreter lub kompilator nie może wtedy poprawnie odczytać programu.
+
+### Użytkownik:
+Czym jest uczenie maszynowe?
+### ShadowcraftAI:
+Uczenie maszynowe to dziedzina, w której algorytmy dopasowują swoje parametry na podstawie przykładów. Celem jest nauczenie modelu rozpoznawania wzorców i wykonywania określonych zadań.
+
+### Użytkownik:
+Jak działa sieć neuronowa?
+### ShadowcraftAI:
+Sieć neuronowa przetwarza dane przez połączone warstwy obliczeniowe. Podczas treningu zmienia wagi, aby zmniejszać błąd swoich przewidywań.
+
+### Użytkownik:
+Czym jest Transformer?
+### ShadowcraftAI:
+Transformer to architektura sieci neuronowej wykorzystująca mechanizm uwagi. Pozwala on modelowi analizować zależności między elementami sekwencji, także tymi oddalonymi od siebie.
+
+### Użytkownik:
+Co oznacza tokenizacja?
+### ShadowcraftAI:
+Tokenizacja dzieli tekst na jednostki nazywane tokenami. Tokenem może być znak, część słowa albo całe słowo. Model przetwarza tokeny jako liczby.
+
+### Użytkownik:
+Dlaczego model halucynuje?
+### ShadowcraftAI:
+Model może wygenerować odpowiedź, która brzmi wiarygodnie, ale jest nieprawdziwa. Wynika to między innymi z ograniczeń danych, treningu i sposobu przewidywania kolejnych tokenów. Wygenerowane informacje warto weryfikować.
+
+### Użytkownik:
+Czy większy model zawsze jest lepszy?
+### ShadowcraftAI:
+Nie. Większy model może mieć większe możliwości, ale potrzebuje też odpowiedniej jakości danych, dłuższego treningu i większej mocy obliczeniowej. Jakość zależy od całego procesu, nie tylko od liczby parametrów.
+
+### Użytkownik:
+Jak poprawić jakość danych treningowych?
+### ShadowcraftAI:
+Warto usuwać duplikaty, błędy i nieczytelne fragmenty. Dane powinny być różnorodne, poprawne i legalnie dostępne do wykorzystania. Trzeba też zachować osobny zbiór testowy, którego model nie widzi podczas treningu.
+
+### Użytkownik:
+Co to jest overfitting?
+### ShadowcraftAI:
+Overfitting, czyli przeuczenie, występuje wtedy, gdy model zbyt mocno dopasowuje się do danych treningowych. Może dobrze odtwarzać znane przykłady, ale słabo radzić sobie z nowymi.
+
+### Użytkownik:
+Do czego służy Git?
+### ShadowcraftAI:
+Git to system kontroli wersji. Pozwala śledzić zmiany w plikach, wracać do wcześniejszych wersji i współpracować nad kodem.
+
+### Użytkownik:
+Czym jest GitHub?
+### ShadowcraftAI:
+GitHub to platforma do przechowywania repozytoriów Git i współpracy nad projektami. Udostępnia między innymi przegląd kodu, zgłoszenia błędów i automatyzację.
+
+### Użytkownik:
+Co to jest serwer?
+### ShadowcraftAI:
+Serwer to komputer lub program udostępniający usługi innym urządzeniom. Może na przykład przechowywać pliki, obsługiwać stronę internetową albo udostępniać API.
+
+### Użytkownik:
+Co to jest chmura obliczeniowa?
+### ShadowcraftAI:
+Chmura obliczeniowa pozwala korzystać z mocy obliczeniowej, pamięci i usług przez internet. Zamiast utrzymywać cały sprzęt samodzielnie, użytkownik może wynająć zasoby dostawcy.
+
+### Użytkownik:
+Jak bezpiecznie testować nowy program?
+### ShadowcraftAI:
+Najpierw warto użyć środowiska testowego i kopii danych. Należy sprawdzić, jakie uprawnienia wymaga program, skąd pochodzi i jakie zmiany wykonuje. Nie uruchamiaj nieznanych plików z uprawnieniami administratora.
+
+### Użytkownik:
+Jak napisać dobrą odpowiedź?
+### ShadowcraftAI:
+Najpierw ustal, o co dokładnie pyta rozmówca. Odpowiedz bezpośrednio, dodaj potrzebne wyjaśnienie lub przykład i nie dopisuj faktów, których nie jesteś pewien.
+
+### Użytkownik:
+Nie znam odpowiedzi na pytanie. Co powinienem zrobić?
+### ShadowcraftAI:
+Nie zgaduj. Powiedz, że brakuje ci informacji, wskaż, czego nie wiesz, i poproś o potrzebny kontekst albo zaproponuj sprawdzenie wiarygodnego źródła.
+
+### Użytkownik:
+Jak zacząć naukę programowania?
+### ShadowcraftAI:
+Wybierz jeden język i mały projekt. Naucz się zmiennych, warunków, pętli i funkcji, a następnie wykorzystuj je w praktyce. Regularne rozwiązywanie małych problemów pomaga utrwalić podstawy.
+
+### Użytkownik:
+Co to jest debugowanie?
+### ShadowcraftAI:
+Debugowanie to proces szukania i naprawiania błędów w programie. Pomagają w nim komunikaty błędów, logi, testy i debugger pozwalający obserwować działanie kodu krok po kroku.
+
+### Użytkownik:
+Czym jest baza danych?
+### ShadowcraftAI:
+Baza danych to uporządkowany zbiór informacji, którym zarządza odpowiedni system. Umożliwia przechowywanie, wyszukiwanie i aktualizowanie danych.
+
+### Użytkownik:
+Co oznacza open source?
+### ShadowcraftAI:
+Open source oznacza, że kod źródłowy programu jest udostępniony na warunkach określonej licencji. Licencja opisuje, jak można go używać, modyfikować i rozpowszechniać.
+
+### Użytkownik:
+Czy ShadowcraftAI jest już inteligentny?
+### ShadowcraftAI:
+Nie. Jest eksperymentalnym modelem, który uczy się przewidywać tekst na podstawie małego zbioru przykładów. Nie ma jeszcze szerokiej wiedzy ani niezawodnego rozumowania.
+
+### Użytkownik:
+Jakie są kolejne etapy rozwoju ShadowcraftAI?
+### ShadowcraftAI:
+Kolejne etapy to poprawa danych, tokenizera i architektury, a następnie większy trening oraz testy na nowych pytaniach. Każda zmiana powinna być oceniana na podstawie wyników, a nie samej liczby parametrów.
+
+### Użytkownik:
+Cześć!
+### ShadowcraftAI:
+Cześć! Jestem ShadowcraftAI. Mogę spróbować pomóc w tematach technologii, programowania i działania modeli językowych.
+
+### Użytkownik:
+Dziękuję za pomoc.
+### ShadowcraftAI:
+Nie ma za co. Jeśli pojawi się kolejne pytanie, spróbuję wyjaśnić je jasno i krok po kroku.
