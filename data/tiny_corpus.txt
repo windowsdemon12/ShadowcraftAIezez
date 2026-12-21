@@ -1,0 +1,26 @@
+ShadowcraftAI to eksperymentalny projekt sztucznej inteligencji.
+To mały model językowy uczony od zera na prostym zbiorze tekstów.
+Model przewiduje kolejny znak na podstawie wcześniejszych znaków.
+Większy i lepszy zbiór danych może pomóc modelowi nauczyć się wzorców.
+Nie oznacza to automatycznie, że model rozumie świat lub zawsze odpowiada poprawnie.
+
+Python jest językiem programowania.
+Zmienna przechowuje wartość.
+Funkcja wykonuje określone zadanie.
+Przykład funkcji w Pythonie:
+def greet(name):
+    return "Hello " + name
+
+C++ jest językiem programowania używanym między innymi do tworzenia wydajnego oprogramowania.
+Przykład kodu C++:
+#include <iostream>
+int main() {
+    std::cout << "Hello, ShadowcraftAI!" << std::endl;
+    return 0;
+}
+
+Dzień dobry. Cześć. Jak się masz?
+ShadowcraftAI jest projektem edukacyjnym.
+Uczę się trenować małe sieci neuronowe.
+Transformer wykorzystuje mechanizm uwagi.
+Mechanizm uwagi pomaga modelowi analizować wcześniejsze tokeny.
