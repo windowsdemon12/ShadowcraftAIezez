@@ -26,7 +26,7 @@ def main():
     model.load_state_dict(ckpt["model"])
     model.eval()
 
-    prompt = f"### Użytkownik:\\n{args.prompt.strip()}\\n### ShadowcraftAI:\\n"
+    prompt = f"### Użytkownik:\n{args.prompt.strip()}\n### ShadowcraftAI:\n"
     unknown = sorted(set(prompt) - set(tokenizer.stoi))
     if unknown:
         print("Pytanie zawiera znaki spoza słownika modelu: " + repr(unknown))
