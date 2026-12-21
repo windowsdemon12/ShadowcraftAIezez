@@ -7,9 +7,9 @@ class Config:
     seed: int = 42
     batch_size: int = 16
     block_size: int = 128
-    max_steps: int = 900
-    eval_interval: int = 150
-    learning_rate: float = 3e-4
+    max_steps: int = 1800
+    eval_interval: int = 300
+    learning_rate: float = 2e-4
     eval_batches: int = 8
     n_embd: int = 80
     n_head: int = 4
