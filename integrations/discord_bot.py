@@ -4,7 +4,7 @@ import discord
 import httpx
 
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
-AI_URL = os.getenv("SHADOWCRAFTAI_URL", "http://127.0.0.1:8000").rstrip("/")
+AI_URL = os.getenv("SHADOWCRAFTAI_URL", "https://shadowcraftai-api.onrender.com").rstrip("/")
 AI_KEY = os.getenv("SHADOWCRAFTAI_API_KEY")
 intents = discord.Intents.default()
 intents.message_content = True
