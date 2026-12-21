@@ -11,7 +11,7 @@ def main():
     random.seed(cfg.seed)
     torch.manual_seed(cfg.seed)
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    print(f"ShadowcraftAI 0.3.0 | device: {device}")
+    print(f"ShadowcraftAI 0.5.0 | device: {device}")
 
     text = load_corpus(cfg.data_path)
     tokenizer = CharTokenizer(text)
