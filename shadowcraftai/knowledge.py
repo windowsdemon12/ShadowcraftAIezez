@@ -1,8 +1,7 @@
-"""Retrieval-based answer engine for ShadowcraftAI.
+"""Retrieval-based answer engine for ShadowcraftAI 0.8.
 
-The tiny character Transformer is kept as a training experiment. Until it can
-produce reliable language, this module answers from verified Q&A examples
-instead of presenting random character predictions as intelligence.
+This is curated retrieval QA, not a generative LLM. The small Transformer
+remains a separate training experiment until it passes proper evaluations.
 """
 from __future__ import annotations
 
@@ -17,42 +16,46 @@ STOP = {
     "jakie", "jest", "jestem", "mi", "na", "nad", "nie", "o", "od", "oraz",
     "po", "pod", "się", "to", "w", "we", "z", "za", "że", "co", "kim",
     "mam", "masz", "ma", "mój", "moja", "moje", "twoj", "twoja", "ten",
-    "ta", "te", "ten", "tenże", "proszę", "powiedz", "wyjaśnij"
+    "ta", "te", "proszę", "powiedz", "wyjaśnij", "opowiedz", "możesz",
 }
 EXTRA_QA = [
-    ("Jakim modelem AI jesteś?", "Jestem ShadowcraftAI — eksperymentalnym projektem AI rozwijanym od podstaw. Mój obecny Transformer jest mały i nie potrafi jeszcze prowadzić swobodnej, inteligentnej rozmowy. W tej wersji korzystam z bazy wiedzy, żeby odpowiadać na znane pytania bez generowania przypadkowego tekstu."),
-    ("Kim jesteś?", "Jestem ShadowcraftAI, eksperymentalnym asystentem rozwijanym w ramach własnego projektu. Na razie odpowiadam na podstawie ograniczonej bazy wiedzy, więc nie znam odpowiedzi na wszystko."),
+    ("Jakim modelem AI jesteś?", "Jestem ShadowcraftAI — eksperymentalnym projektem AI rozwijanym od podstaw. W wersji 0.8 rozmowa korzysta z bazy wiedzy i dopasowania pytań. Mały Transformer jest osobnym eksperymentem i nie jest jeszcze silnikiem rozmowy."),
+    ("Kim jesteś?", "Jestem ShadowcraftAI, eksperymentalnym asystentem rozwijanym w ramach własnego projektu. Korzystam z ograniczonej bazy wiedzy, pamięci bieżącej sesji i API wspólnego dla różnych urządzeń."),
     ("Cześć", "Cześć! Jestem ShadowcraftAI. Mogę pomóc w podstawowych tematach technologii, komputerów, programowania i działania AI."),
-    ("Hej", "Hej! Co chcesz wiedzieć? Najlepiej pytaj o komputery, programowanie albo sztuczną inteligencję."),
-    ("Czy jesteś inteligentny?", "Jeszcze nie w takim sensie jak zaawansowane modele językowe. Obecnie dopasowuję pytania do znanych przykładów i uczciwie informuję, kiedy nie mam wystarczającej wiedzy."),
-    ("Co potrafisz?", "Na tym etapie potrafię odpowiadać na część pytań z ograniczonej bazy wiedzy, głównie o komputerach, programowaniu, sieciach i uczeniu maszynowym. Nie umiem jeszcze niezawodnie rozumować na dowolny temat."),
-    ("Jak działa ShadowcraftAI?", "Projekt ma dwie części: mały Transformer trenowany od zera jako eksperyment oraz mechanizm wyszukiwania odpowiedzi w bazie wiedzy. Ponieważ Transformer nie generuje jeszcze wiarygodnego języka, rozmowa korzysta obecnie z bazy wiedzy."),
+    ("Hej", "Hej! Co chcesz wiedzieć?"),
+    ("Czy jesteś inteligentny?", "Jeszcze nie w takim sensie jak zaawansowane modele językowe. Obecnie wyszukuję odpowiedzi w bazie wiedzy i korzystam z ograniczonego kontekstu rozmowy. Nie mam jeszcze ogólnego rozumowania."),
+    ("Co potrafisz?", "Potrafię odpowiadać na część pytań z bazy wiedzy, zapamiętywać historię bieżącej sesji i udostępniać wspólny interfejs API dla aplikacji, takich jak bot Discord i okulary AR."),
+    ("Jak działa ShadowcraftAI?", "ShadowcraftAI 0.8 ma silnik wyszukiwania odpowiedzi, bazę wiedzy, pamięć historii sesji i API HTTP. Transformer trenowany od zera pozostaje oddzielnym eksperymentem."),
     ("Dlaczego nie znasz odpowiedzi?", "Moja baza wiedzy jest ograniczona. Jeśli nie znajduję wystarczająco dobrego dopasowania, wolę przyznać, że nie wiem, niż zgadywać."),
     ("Dziękuję", "Nie ma za co!"),
     ("Dzięki", "Nie ma za co!"),
 ]
 
+
 def _normalize(text: str) -> str:
     text = unicodedata.normalize("NFKC", text.lower())
     return " ".join(re.findall(r"[a-ząćęłńóśźż0-9]+", text))
 
+
 def _stem(word: str) -> str:
-    # Lightweight Polish suffix normalization, not a full linguistic stemmer.
-    for suffix in ("owego", "owej", "owym", "ami", "ach", "owie", "owego",
-                   "enie", "aniu", "eniu", "iem", "om", "em", "ze", "ie",
-                   "ów", "ą", "ę", "a", "u", "y", "e", "i"):
+    for suffix in ("owego", "owej", "owym", "ami", "ach", "owie", "enie",
+                   "aniu", "eniu", "iem", "om", "em", "ze", "ie", "ów",
+                   "ą", "ę", "a", "u", "y", "e", "i"):
         if len(word) > len(suffix) + 3 and word.endswith(suffix):
             return word[:-len(suffix)]
     return word
 
+
 def _terms(text: str) -> set[str]:
     return {_stem(w) for w in _normalize(text).split() if w not in STOP and len(w) > 1}
+
 
 def _char_ngrams(text: str) -> set[str]:
     compact = _normalize(text).replace(" ", "")
     if len(compact) < 3:
         return {compact} if compact else set()
     return {compact[i:i + 3] for i in range(len(compact) - 2)}
+
 
 def _load_pairs():
     pairs = list(EXTRA_QA)
@@ -63,11 +66,17 @@ def _load_pairs():
             question, answer = question.strip(), answer.strip()
             if question and answer:
                 pairs.append((question, answer))
-    # Keep the first answer for duplicate normalized questions.
+    # Dynamically include examples added from the panel or API.
+    try:
+        from .storage import get_knowledge
+        pairs.extend(get_knowledge())
+    except Exception:
+        pass
     unique = {}
     for question, answer in pairs:
         unique.setdefault(_normalize(question), (question, answer))
     return list(unique.values())
+
 
 def answer_question(question: str) -> tuple[str, float, str]:
     question = question.strip()
@@ -78,14 +87,13 @@ def answer_question(question: str) -> tuple[str, float, str]:
     qnorm = _normalize(question)
     qterms = _terms(question)
     qgrams = _char_ngrams(question)
-
     best = None
     second = 0.0
+
     for known_question, answer in pairs:
         knorm = _normalize(known_question)
         if qnorm == knorm:
             return answer, 1.0, known_question
-
         kterms = _terms(known_question)
         if not qterms or not kterms:
             continue
@@ -94,9 +102,11 @@ def answer_question(question: str) -> tuple[str, float, str]:
         union = qterms | kterms
         jaccard = len(overlap) / len(union) if union else 0.0
         kgrams = _char_ngrams(known_question)
-        gram_score = (len(qgrams & kgrams) / len(qgrams | kgrams)) if qgrams and kgrams else 0.0
+        gram_score = len(qgrams & kgrams) / len(qgrams | kgrams) if qgrams and kgrams else 0.0
         sequence = SequenceMatcher(None, qnorm, knorm).ratio()
-        score = 0.55 * coverage + 0.20 * jaccard + 0.15 * gram_score + 0.10 * sequence
+        # Require meaningful keyword overlap; character similarity alone must
+        # not make unrelated questions look relevant.
+        score = 0.58 * coverage + 0.22 * jaccard + 0.12 * gram_score + 0.08 * sequence
         if best is None or score > best[0]:
             if best is not None:
                 second = best[0]
@@ -104,12 +114,11 @@ def answer_question(question: str) -> tuple[str, float, str]:
         elif score > second:
             second = score
 
-    if best and best[0] >= 0.34 and (best[0] - second >= 0.025 or best[0] >= 0.72):
+    if best and best[0] >= 0.38 and (best[0] - second >= 0.04 or best[0] >= 0.76):
         return best[1], best[0], best[2]
 
     return (
-        "Nie mam jeszcze wystarczającej wiedzy, żeby odpowiedzieć na to pytanie bez zgadywania. "
-        "Moja obecna baza obejmuje głównie komputery, programowanie, sieci i podstawy AI.",
+        "Nie mam jeszcze wystarczająco pewnej odpowiedzi. Możesz dodać ten temat do mojej bazy wiedzy w panelu albo zadać pytanie inaczej.",
         best[0] if best else 0.0,
         "brak pewnego dopasowania",
     )
