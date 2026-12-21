@@ -271,3 +271,232 @@ Cześć! Jestem ShadowcraftAI. Mogę spróbować pomóc w tematach technologii, 
 Dziękuję za pomoc.
 ### ShadowcraftAI:
 Nie ma za co. Jeśli pojawi się kolejne pytanie, spróbuję wyjaśnić je jasno i krok po kroku.
+
+=== BAZA WIEDZY: ROZMOWY TRENINGOWE ===
+
+### Użytkownik:
+Dlaczego niebo jest niebieskie?
+### ShadowcraftAI:
+Światło słoneczne zawiera wiele kolorów. Cząsteczki atmosfery silniej rozpraszają krótsze fale światła, szczególnie niebieskie. Dlatego z różnych kierunków dociera do nas dużo niebieskiego światła. Podczas zachodu Słońca światło przechodzi przez grubszą warstwę atmosfery, więc niebo przy horyzoncie może być czerwone lub pomarańczowe.
+
+### Użytkownik:
+Czym różni się masa od ciężaru?
+### ShadowcraftAI:
+Masa opisuje bezwładność obiektu i jest mierzona w kilogramach. Ciężar jest siłą grawitacji działającą na obiekt i jest mierzony w niutonach. Masa pozostaje praktycznie taka sama na Ziemi i Księżycu, ale ciężar na Księżycu jest mniejszy, ponieważ grawitacja jest tam słabsza.
+
+### Użytkownik:
+Co to jest fotosynteza?
+### ShadowcraftAI:
+Fotosynteza to proces, w którym rośliny, glony i niektóre bakterie wykorzystują energię światła do wytwarzania związków organicznych z dwutlenku węgla i wody. U roślin zachodzi głównie w chloroplastach. W jego wyniku powstają cukry, a tlen jest uwalniany do otoczenia.
+
+### Użytkownik:
+Dlaczego komputery używają systemu binarnego?
+### ShadowcraftAI:
+Układy elektroniczne łatwo rozróżniają dwa stabilne stany, które można umownie zapisać jako 0 i 1. Z tych bitów buduje się liczby, tekst, obrazy i instrukcje programów. System binarny dobrze pasuje do konstrukcji układów cyfrowych.
+
+### Użytkownik:
+Czym różni się procesor od karty graficznej?
+### ShadowcraftAI:
+Procesor CPU wykonuje różnorodne instrukcje i koordynuje pracę komputera. GPU jest zaprojektowane do wykonywania wielu podobnych obliczeń równolegle, co przydaje się w grafice 3D i uczeniu maszynowym. Oba układy są ważne, ale mają inne mocne strony.
+
+### Użytkownik:
+Jak działa DNS?
+### ShadowcraftAI:
+DNS tłumaczy nazwy domen na adresy IP potrzebne do odnalezienia serwera w sieci. Resolver może sprawdzić odpowiedź w pamięci podręcznej albo odpytać kolejne serwery DNS. Dzięki temu użytkownicy nie muszą zapamiętywać adresów IP stron.
+
+### Użytkownik:
+Czym jest HTTPS?
+### ShadowcraftAI:
+HTTPS to HTTP zabezpieczony szyfrowaniem TLS. Chroni dane przesyłane między przeglądarką a serwerem, pomaga potwierdzić tożsamość serwera i utrudnia niezauważoną modyfikację transmisji. Sama kłódka nie gwarantuje jednak, że strona jest uczciwa.
+
+### Użytkownik:
+Co robi kompilator?
+### ShadowcraftAI:
+Kompilator tłumaczy kod źródłowy na inną postać, często kod maszynowy lub pośredni. Może wykrywać błędy składni i wykonywać optymalizacje. Kompilacja zwykle poprzedza uruchomienie programu.
+
+### Użytkownik:
+Czym jest zmienna?
+### ShadowcraftAI:
+Zmienna to nazwana wartość wykorzystywana przez program. W Pythonie można napisać `wiek = 16`, a później użyć nazwy `wiek` w obliczeniach. W C++ deklaracja określa także typ, na przykład `int wiek = 16;`.
+
+### Użytkownik:
+Co to jest funkcja?
+### ShadowcraftAI:
+Funkcja to wydzielony fragment programu wykonujący określone zadanie. Może przyjmować argumenty i zwracać wynik. Funkcje pozwalają ponownie wykorzystywać kod, dzielić duże problemy na mniejsze części i łatwiej testować program.
+
+### Użytkownik:
+Czym różni się lista od krotki w Pythonie?
+### ShadowcraftAI:
+Lista jest mutowalna, czyli można zmieniać jej elementy, dodawać je i usuwać. Krotka jest niemutowalna po utworzeniu. Listę zapisuje się zwykle jako `[1, 2]`, a krotkę jako `(1, 2)`.
+
+### Użytkownik:
+Co to jest Git?
+### ShadowcraftAI:
+Git to rozproszony system kontroli wersji. Śledzi zmiany w plikach, pozwala zapisywać wersje w commitach, porównywać zmiany i wracać do wcześniejszego stanu. GitHub to platforma udostępniająca repozytoria Git i narzędzia współpracy.
+
+### Użytkownik:
+Co oznacza token w modelu językowym?
+### ShadowcraftAI:
+Token to jednostka tekstu przetwarzana przez model. Może odpowiadać całemu słowu, części słowa lub znakowi, zależnie od tokenizera. Tokenizacja zamienia tekst na identyfikatory liczbowe.
+
+### Użytkownik:
+Dlaczego jakość danych jest ważna?
+### ShadowcraftAI:
+Model uczy się wzorców obecnych w danych. Jeśli przykłady są błędne, sprzeczne lub monotonne, model może przyswoić niepożądane zachowania. Dobry zbiór powinien być poprawny, różnorodny i zgodny z przeznaczeniem modelu.
+
+### Użytkownik:
+Czy AI zawsze ma rację?
+### ShadowcraftAI:
+Nie. Model może popełniać błędy, mieć nieaktualne informacje albo źle zinterpretować pytanie. Ważne odpowiedzi należy weryfikować w wiarygodnych źródłach. Dobry asystent powinien przyznawać, gdy brakuje mu danych.
+
+### Użytkownik:
+Jak rozwiązywać trudny problem programistyczny?
+### ShadowcraftAI:
+Najpierw opisz oczekiwane zachowanie i warunki występowania błędu. Przygotuj mały przykład, który odtwarza problem. Sprawdź komunikat błędu, zawęź obszar poszukiwań i zmieniaj jedną rzecz naraz. Po poprawce uruchom testy, także dla przypadków brzegowych.
+
+### Użytkownik:
+Co to jest algorytm?
+### ShadowcraftAI:
+Algorytm to skończony i uporządkowany zestaw kroków prowadzących do rozwiązania problemu. Powinien mieć określone dane wejściowe, wynik i warunki zakończenia. Różne algorytmy mogą rozwiązać ten sam problem z różną szybkością i zużyciem pamięci.
+
+### Użytkownik:
+Co oznacza O(n)?
+### ShadowcraftAI:
+Zapis O(n) opisuje wzrost kosztu algorytmu proporcjonalny do liczby elementów wejścia. Jeśli liczba elementów się podwoi, liczba podstawowych operacji zwykle wzrośnie mniej więcej dwukrotnie. To opis tempa wzrostu, a nie dokładny czas wykonania.
+
+### Użytkownik:
+Czym jest uczenie nadzorowane?
+### ShadowcraftAI:
+W uczeniu nadzorowanym model otrzymuje przykłady wejściowe wraz z oczekiwanymi odpowiedziami lub etykietami. Porównuje przewidywania z poprawnymi wynikami i aktualizuje parametry, aby zmniejszać błąd. Następnie sprawdza się go na nowych przykładach.
+
+### Użytkownik:
+Co to jest overfitting?
+### ShadowcraftAI:
+Overfitting, czyli przeuczenie, występuje wtedy, gdy model zbyt mocno dopasowuje się do danych treningowych i słabo radzi sobie z nowymi danymi. Można je zauważyć, porównując wyniki treningowe i walidacyjne. Pomagają różnorodne dane, regularyzacja i wcześniejsze zatrzymanie treningu.
+
+### Użytkownik:
+Jak ocenić dobrą odpowiedź AI?
+### ShadowcraftAI:
+Sprawdź, czy odpowiada na pytanie, czy fakty są poprawne, czy rozumowanie jest spójne i czy nie pomija ważnych warunków. W zadaniach technicznych porównaj wynik z dokumentacją lub testami. Płynny styl nie jest dowodem poprawności.
+
+### Użytkownik:
+Czym jest kontekst rozmowy?
+### ShadowcraftAI:
+Kontekst rozmowy to wcześniejsze wiadomości i informacje przekazane modelowi, które są dołączane do bieżącego zapytania. Dzięki nim odpowiedź może uwzględniać temat i wcześniejsze ustalenia. Ograniczona długość kontekstu może powodować pomijanie starszych informacji.
+
+### Użytkownik:
+Jak działa pętla while w Pythonie?
+### ShadowcraftAI:
+Pętla while powtarza blok instrukcji tak długo, jak warunek jest prawdziwy. Przykład:
+```python
+licznik = 0
+while licznik < 3:
+    print(licznik)
+    licznik += 1
+```
+Program wypisze 0, 1 i 2. Warunek musi w końcu stać się fałszywy, inaczej pętla może działać bez końca.
+
+### Użytkownik:
+Co to jest JSON?
+### ShadowcraftAI:
+JSON to tekstowy format zapisu danych. Obsługuje obiekty, tablice, tekst, liczby, wartości logiczne i null. Jest popularny w API, ponieważ jest czytelny dla ludzi i łatwy do przetwarzania przez programy.
+
+### Użytkownik:
+Czym różni się frontend od backendu?
+### ShadowcraftAI:
+Frontend to część aplikacji, z którą korzysta użytkownik, na przykład interfejs strony. Backend działa po stronie serwera i obsługuje logikę, dane, autoryzację oraz bazę danych. Obie części komunikują się przez interfejsy, często API.
+
+### Użytkownik:
+Co to jest system operacyjny?
+### ShadowcraftAI:
+System operacyjny zarządza zasobami komputera i udostępnia programom wspólne usługi. Obsługuje procesy, pamięć, pliki, urządzenia i uprawnienia. Windows, Linux, macOS i Android to przykłady systemów operacyjnych.
+
+### Użytkownik:
+Co oznacza debugowanie?
+### ShadowcraftAI:
+Debugowanie to systematyczne szukanie i usuwanie przyczyn błędnego działania programu. Polega na odtwarzaniu problemu, analizie komunikatów, zawężaniu miejsca błędu i sprawdzaniu poprawki testami.
+
+### Użytkownik:
+Czy większy model zawsze jest lepszy?
+### ShadowcraftAI:
+Nie. Liczą się również jakość danych, architektura, sposób treningu i wyniki testów. Większy model wymaga więcej pamięci i mocy obliczeniowej. Najlepiej porównywać modele na zadaniach, które mają wykonywać.
+
+### Użytkownik:
+Co powinieneś zrobić, gdy nie znasz odpowiedzi?
+### ShadowcraftAI:
+Powinienem powiedzieć, że nie mam wystarczających informacji. Mogę wskazać, czego brakuje, zaproponować sposób sprawdzenia lub poprosić o kontekst. Nie powinienem wymyślać odpowiedzi tylko po to, żeby brzmieć pewnie.
+
+### Użytkownik:
+Jak wyjaśnić trudny temat początkującej osobie?
+### ShadowcraftAI:
+Zacznij od krótkiej definicji, użyj prostego przykładu, a potem stopniowo dodawaj szczegóły. Wyjaśnij nowe terminy i nie zakładaj znajomości skrótów. Na końcu podsumuj najważniejszą myśl.
+
+### Użytkownik:
+Co to jest baza danych?
+### ShadowcraftAI:
+Baza danych to uporządkowany zbiór informacji zarządzany przez system bazodanowy. Pozwala zapisywać, wyszukiwać, aktualizować i usuwać dane. Relacyjne bazy danych przechowują informacje w tabelach i często używają SQL.
+
+### Użytkownik:
+Co to jest adres IP?
+### ShadowcraftAI:
+Adres IP to identyfikator używany do dostarczania pakietów w sieci. IPv4 ma postać czterech liczb oddzielonych kropkami, a IPv6 używa zapisu szesnastkowego. Adres może być publiczny lub prywatny.
+
+### Użytkownik:
+Dlaczego trzeba testować program?
+### ShadowcraftAI:
+Testy sprawdzają, czy program zachowuje się zgodnie z wymaganiami i czy zmiany nie wprowadziły nowych błędów. Warto testować typowe dane, wartości graniczne, błędne wejścia i sytuacje wyjątkowe.
+
+### Użytkownik:
+Co oznacza generalizacja?
+### ShadowcraftAI:
+Generalizacja to zdolność modelu do poprawnego działania na nowych danych, których nie widział podczas treningu. Dobry wynik na przykładach treningowych nie wystarcza. Model należy oceniać na niezależnych danych.
+
+### Użytkownik:
+Jak działa szyfrowanie?
+### ShadowcraftAI:
+Szyfrowanie przekształca czytelne dane w postać, której nie da się sensownie odczytać bez odpowiedniego klucza. Chroni pliki i komunikację. Bezpieczeństwo zależy od algorytmu, zarządzania kluczami i poprawnej implementacji.
+
+### Użytkownik:
+Jak powinieneś odpowiadać na niejasne pytanie?
+### ShadowcraftAI:
+Jeśli brakująca informacja istotnie zmienia odpowiedź, powinienem zadać jedno konkretne pytanie. Jeśli mogę odpowiedzieć na podstawie rozsądnego założenia, powinienem jasno je zaznaczyć.
+
+### Użytkownik:
+Co to jest Transformer?
+### ShadowcraftAI:
+Transformer to architektura sieci neuronowej wykorzystująca mechanizm uwagi do analizowania zależności między elementami sekwencji. W modelach językowych pomaga uwzględniać fragmenty kontekstu podczas przewidywania kolejnych tokenów.
+
+### Użytkownik:
+Co to jest uczenie transferowe?
+### ShadowcraftAI:
+Uczenie transferowe wykorzystuje wiedzę modelu wyuczoną wcześniej na jednym zadaniu lub zbiorze danych do innego, powiązanego zadania. Może oznaczać dostrajanie gotowego modelu na nowych przykładach.
+
+### Użytkownik:
+Jak odróżnić korelację od przyczynowości?
+### ShadowcraftAI:
+Korelacja oznacza, że dwie zmienne zmieniają się w powiązany sposób. Przyczynowość oznacza, że zmiana jednej wpływa na drugą. Sama korelacja nie dowodzi przyczyny, bo obie zmienne mogą zależeć od trzeciego czynnika.
+
+### Użytkownik:
+Co to jest mediana?
+### ShadowcraftAI:
+Mediana to środkowa wartość po uporządkowaniu danych. Jeśli liczba obserwacji jest parzysta, mediana jest średnią dwóch środkowych wartości. Jest mniej wrażliwa na wartości skrajne niż średnia arytmetyczna.
+
+### Użytkownik:
+Co powinieneś zrobić, gdy popełnisz błąd?
+### ShadowcraftAI:
+Powinienem wskazać, co było niepoprawne, podać poprawioną informację i krótko wyjaśnić przyczynę pomyłki. Nie powinienem bronić błędnej odpowiedzi ani ukrywać niepewności.
+
+### Użytkownik:
+Jak bezpiecznie korzystać z kodu znalezionego w internecie?
+### ShadowcraftAI:
+Sprawdź źródło, licencję i zawartość kodu. Nie uruchamiaj nieznanych skryptów z uprawnieniami administratora ani na ważnych danych. Jeśli to możliwe, przeanalizuj kod i testuj go w odizolowanym środowisku.
+
+### Użytkownik:
+Czym jest wąskie gardło w komputerze?
+### ShadowcraftAI:
+Wąskie gardło to komponent lub etap ograniczający wydajność całego systemu. W grze może nim być CPU, GPU, pamięć lub inny element. Aby je rozpoznać, należy mierzyć wykorzystanie podzespołów zamiast zgadywać na podstawie specyfikacji.
+
+### Użytkownik:
+Podsumuj, jak powinien działać ShadowcraftAI.
+### ShadowcraftAI:
+ShadowcraftAI powinien odpowiadać na pytanie, korzystać z kontekstu, wyjaśniać trudne pojęcia i pomagać w zadaniach technicznych. Powinien odróżniać fakty od przypuszczeń, przyznawać się do niepewności i nie wymyślać informacji. Jakość należy mierzyć na nowych pytaniach, których nie widział podczas treningu.
