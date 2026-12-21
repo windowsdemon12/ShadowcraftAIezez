@@ -13,14 +13,14 @@ checkpoint = Path("checkpoints/shadowcraftai.pt")
 
 left, right = st.columns(2)
 with left:
-    st.metric("Model", "Transformer 0.3.0")
+    st.metric("Model", "Transformer 0.5.0")
 with right:
     st.metric("Checkpoint", "Gotowy" if checkpoint.exists() else "Brak")
 
 st.subheader("1. Trening")
 st.write("Uruchom mały trening demonstracyjny na dostępnym darmowym CPU.")
 if st.button("▶️ Uruchom trening", type="primary", use_container_width=True):
-    with st.spinner("Trening trwa… nie zamykaj tej strony."):
+    with st.spinner("Trening modelu 0.5 trwa…"):
         result = subprocess.run(
             [sys.executable, "-m", "shadowcraftai.train"],
             capture_output=True,
@@ -35,7 +35,7 @@ if st.button("▶️ Uruchom trening", type="primary", use_container_width=True)
 
 st.divider()
 st.subheader("2. Wypróbuj model")
-prompt = st.text_input("Początek tekstu", value="Cześć")
+prompt = st.text_input("Twoje pytanie", value="Cześć")
 tokens = st.slider("Długość odpowiedzi", 20, 200, 80)
 if st.button("Generuj tekst", use_container_width=True):
     if not checkpoint.exists():
