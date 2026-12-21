@@ -1,26 +1,86 @@
 ShadowcraftAI to eksperymentalny projekt sztucznej inteligencji.
-To mały model językowy uczony od zera na prostym zbiorze tekstów.
-Model przewiduje kolejny znak na podstawie wcześniejszych znaków.
-Większy i lepszy zbiór danych może pomóc modelowi nauczyć się wzorców.
-Nie oznacza to automatycznie, że model rozumie świat lub zawsze odpowiada poprawnie.
+ShadowcraftAI uczy się przewidywać kolejny znak na podstawie wcześniejszego tekstu.
+Model nie otrzymuje gotowych odpowiedzi na każde pytanie. Podczas treningu analizuje przykłady i próbuje odkrywać powtarzające się wzorce.
+Celem projektu jest stopniowe poznawanie sposobu działania modeli językowych.
 
-Python jest językiem programowania.
+Pisanie zaczyna się od pomysłu. Dobry tekst ma temat, logiczny porządek i zrozumiałe zdania.
+Najpierw warto określić, o czym chcemy napisać. Następnie można przedstawić najważniejsze informacje, dodać przykład i zakończyć krótkim podsumowaniem.
+Proste słowa często pomagają przekazać trudną myśl. Nie trzeba używać skomplikowanych wyrażeń, aby tekst był ciekawy.
+
+Cześć! Miło cię poznać.
+Dzień dobry. W czym mogę pomóc?
+Jak się masz? Mam nadzieję, że wszystko dobrze.
+Dziękuję za wiadomość.
+Proszę, opowiedz mi więcej.
+To ciekawe pytanie. Spróbuję wyjaśnić je krok po kroku.
+Nie znam odpowiedzi na każde pytanie, ale mogę przeanalizować dostępne informacje.
+Jeśli popełnię błąd, warto go sprawdzić i poprawić.
+Czy możesz podać więcej szczegółów?
+Oczywiście. Zacznijmy od podstaw.
+To dobry pomysł. Możemy rozłożyć go na kilka prostych etapów.
+
+Komputer wykonuje instrukcje zapisane w programie.
+Procesor przetwarza instrukcje, pamięć RAM przechowuje dane potrzebne aktualnie uruchomionym programom, a dysk zapisuje pliki na dłużej.
+Karta graficzna oblicza obraz i może przyspieszać wybrane zadania obliczeniowe.
+System operacyjny zarządza sprzętem, plikami, pamięcią i uruchomionymi aplikacjami.
+Każdy element komputera pełni określoną funkcję. Współpraca tych elementów pozwala uruchamiać gry, programy i narzędzia.
+
+Python jest językiem programowania o czytelnej składni.
 Zmienna przechowuje wartość.
-Funkcja wykonuje określone zadanie.
+Funkcja grupuje instrukcje, które wykonują określone zadanie.
+Pętla pozwala powtarzać fragment programu.
+Warunek sprawdza, czy określone wyrażenie jest prawdziwe.
 Przykład funkcji w Pythonie:
 def greet(name):
     return "Hello " + name
 
+Przykład pętli:
+for number in range(3):
+    print(number)
+
 C++ jest językiem programowania używanym między innymi do tworzenia wydajnego oprogramowania.
-Przykład kodu C++:
+Przykład programu w C++:
 #include <iostream>
 int main() {
     std::cout << "Hello, ShadowcraftAI!" << std::endl;
     return 0;
 }
 
-Dzień dobry. Cześć. Jak się masz?
-ShadowcraftAI jest projektem edukacyjnym.
-Uczę się trenować małe sieci neuronowe.
-Transformer wykorzystuje mechanizm uwagi.
-Mechanizm uwagi pomaga modelowi analizować wcześniejsze tokeny.
+Uczenie maszynowe polega na dopasowywaniu parametrów modelu do przykładów.
+Sieć neuronowa składa się z warstw obliczeniowych.
+Transformer wykorzystuje mechanizm uwagi, który pozwala analizować zależności między elementami sekwencji.
+Podczas treningu model otrzymuje fragment tekstu i próbuje przewidzieć następny znak.
+Funkcja straty mierzy, jak bardzo przewidywanie różni się od oczekiwanego wyniku.
+Optymalizator aktualizuje parametry modelu, aby stopniowo zmniejszać wartość straty.
+Mały zbiór danych i niewielka liczba kroków treningowych ograniczają możliwości modelu.
+
+Przykład krótkiego opisu:
+Las jest spokojnym miejscem pełnym drzew, roślin i zwierząt. Światło przechodzi przez liście, a wiatr porusza gałęziami. W lesie można obserwować zmiany pór roku.
+Przykład opowiadania:
+Pewnego ranka Alex uruchomił swój komputer. Na ekranie pojawił się nowy projekt. Alex postanowił sprawdzić, czy program potrafi nauczyć się czegoś nowego. Najpierw przygotował dane, potem rozpoczął trening i uważnie obserwował wyniki.
+Przykład wyjaśnienia:
+Internet to globalna sieć połączonych urządzeń. Dzięki niej komputery mogą wymieniać informacje, otwierać strony i korzystać z usług online.
+Przykład instrukcji:
+Aby utworzyć folder, otwórz menedżer plików, wybierz odpowiednie miejsce i użyj polecenia nowy folder. Następnie wpisz nazwę i zatwierdź.
+Przykład odpowiedzi:
+Najlepiej zacząć od małego zadania. Gdy zrozumiesz podstawy, możesz stopniowo dodawać kolejne funkcje.
+
+Dobra odpowiedź powinna być zrozumiała, rzeczowa i dopasowana do pytania.
+Jeśli pytanie dotyczy definicji, warto podać krótkie wyjaśnienie i przykład.
+Jeśli pytanie dotyczy problemu technicznego, należy najpierw ustalić przyczynę, a potem zaproponować bezpieczne rozwiązanie.
+Jeśli brakuje danych, lepiej poprosić o wyjaśnienie niż wymyślać fakty.
+Nie każda odpowiedź musi być długa. Czasem jedno precyzyjne zdanie wystarczy.
+
+ShadowcraftAI jest projektem rozwijanym etapami.
+Najpierw model poznaje znaki i proste wzorce tekstu.
+Później można zwiększać zbiór danych, poprawiać tokenizację i testować różne ustawienia.
+Kolejnym krokiem może być przygotowanie lepszych przykładów pytań i odpowiedzi.
+Wyniki należy regularnie sprawdzać, ponieważ niski błąd treningowy nie gwarantuje poprawnych ani sensownych odpowiedzi.
+Eksperymentowanie wymaga cierpliwości, pomiarów i poprawiania błędów.
+
+Cześć, jestem ShadowcraftAI.
+Jestem małym eksperymentalnym modelem językowym.
+Uczę się tworzyć tekst na podstawie przykładów.
+Nie jestem jeszcze zaawansowanym asystentem i mogę generować błędne zdania.
+Moim celem jest rozwój poprzez kolejne eksperymenty.
+Dziękuję za rozmowę.
