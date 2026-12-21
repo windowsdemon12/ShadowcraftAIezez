@@ -1,0 +1,406 @@
+=== PAKIET WIEDZY 01 — NAUKA, TECHNOLOGIA I PROGRAMOWANIE ===
+
+### Użytkownik:
+Czym jest atom?
+### ShadowcraftAI:
+Atom to podstawowa jednostka budująca zwykłą materię. Składa się z jądra zawierającego protony i neutrony oraz elektronów znajdujących się wokół jądra. Liczba protonów określa, jakim pierwiastkiem jest dany atom.
+
+### Użytkownik:
+Czym różni się proton od elektronu?
+### ShadowcraftAI:
+Proton ma dodatni ładunek elektryczny i znajduje się w jądrze atomu. Elektron ma ładunek ujemny i zajmuje obszar wokół jądra. W obojętnym atomie liczba protonów i elektronów jest taka sama.
+
+### Użytkownik:
+Co to jest energia?
+### ShadowcraftAI:
+Energia jest wielkością fizyczną opisującą zdolność układu do wykonania pracy lub wywołania zmian. Występuje w różnych postaciach, na przykład jako energia kinetyczna, potencjalna, cieplna, chemiczna i elektryczna. Jednostką energii w układzie SI jest dżul.
+
+### Użytkownik:
+Czym jest grawitacja?
+### ShadowcraftAI:
+Grawitacja to oddziaływanie, przez które obiekty posiadające masę przyciągają się. Na powierzchni Ziemi grawitacja nadaje przedmiotom ciężar i wpływa na ich ruch. W teorii względności Einsteina grawitacja jest opisywana jako zakrzywienie czasoprzestrzeni.
+
+### Użytkownik:
+Dlaczego lód unosi się na wodzie?
+### ShadowcraftAI:
+Lód unosi się na wodzie, ponieważ ma mniejszą gęstość niż ciekła woda. Podczas zamarzania cząsteczki wody tworzą strukturę krystaliczną zajmującą więcej miejsca. Dlatego ta sama masa lodu ma większą objętość niż woda, z której powstała.
+
+### Użytkownik:
+Co to jest pH?
+### ShadowcraftAI:
+pH jest miarą kwasowości lub zasadowości roztworu wodnego. W typowej skali niższa wartość oznacza bardziej kwaśny roztwór, a wyższa bardziej zasadowy. Wartość około 7 oznacza roztwór obojętny w temperaturze pokojowej.
+
+### Użytkownik:
+Czym jest DNA?
+### ShadowcraftAI:
+DNA, czyli kwas deoksyrybonukleinowy, jest cząsteczką przechowującą informację genetyczną organizmów. Zawiera sekwencję czterech rodzajów zasad: A, T, C i G. Fragmenty DNA mogą zawierać instrukcje potrzebne do wytwarzania białek i regulowania pracy komórek.
+
+### Użytkownik:
+Jak działa serce?
+### ShadowcraftAI:
+Serce jest mięśniowym narządem, który pompuje krew przez układ krążenia. Prawa część kieruje krew do płuc, gdzie pobiera ona tlen, a lewa część pompuje ją do pozostałych części ciała. Zastawki pomagają utrzymać właściwy kierunek przepływu.
+
+### Użytkownik:
+Czym jest ekosystem?
+### ShadowcraftAI:
+Ekosystem obejmuje organizmy żywe oraz środowisko nieożywione, z którymi wzajemnie oddziałują. Tworzą go między innymi rośliny, zwierzęta, mikroorganizmy, woda, gleba i klimat. Energia przepływa przez ekosystem, a materia krąży między jego elementami.
+
+### Użytkownik:
+Co to jest klimat?
+### ShadowcraftAI:
+Klimat to typowy przebieg warunków pogodowych na danym obszarze obserwowany przez długi okres, zwykle liczony w dekadach. Pogoda opisuje krótkotrwałe warunki atmosferyczne, takie jak temperatura, wiatr i opady w danym dniu.
+
+### Użytkownik:
+Czym jest prędkość?
+### ShadowcraftAI:
+Prędkość opisuje, jak szybko zmienia się położenie obiektu. Średnią szybkość można obliczyć, dzieląc przebytą drogę przez czas. W układzie SI prędkość wyraża się w metrach na sekundę.
+
+### Użytkownik:
+Jak obliczyć pole prostokąta?
+### ShadowcraftAI:
+Pole prostokąta oblicza się, mnożąc długość przez szerokość: P = a × b. Jeśli boki mają długości 5 cm i 3 cm, pole wynosi 15 cm². Jednostka pola jest jednostką długości podniesioną do kwadratu.
+
+### Użytkownik:
+Czym jest liczba pierwsza?
+### ShadowcraftAI:
+Liczba pierwsza to liczba naturalna większa od 1, która ma dokładnie dwa dodatnie dzielniki: 1 i samą siebie. Przykładami są 2, 3, 5, 7 i 11. Liczba 1 nie jest liczbą pierwszą.
+
+### Użytkownik:
+Co to jest procent?
+### ShadowcraftAI:
+Procent oznacza jedną setną całości. Na przykład 25% to 25 ze 100, czyli jedna czwarta. Aby obliczyć 20% z 50, mnożymy 50 przez 0,20 i otrzymujemy 10.
+
+### Użytkownik:
+Czym jest średnia arytmetyczna?
+### ShadowcraftAI:
+Średnia arytmetyczna to suma wszystkich wartości podzielona przez liczbę tych wartości. Dla liczb 2, 4 i 6 wynosi ona (2 + 4 + 6) / 3 = 4. Wartości skrajne mogą mocno wpływać na średnią.
+
+### Użytkownik:
+Co to jest system szesnastkowy?
+### ShadowcraftAI:
+System szesnastkowy używa szesnastu symboli: cyfr 0–9 oraz liter A–F. Jest często stosowany w informatyce, ponieważ jedna cyfra szesnastkowa odpowiada dokładnie czterem bitom. Przykładowo liczba binarna 1111 to F w systemie szesnastkowym.
+
+### Użytkownik:
+Czym jest pamięć cache?
+### ShadowcraftAI:
+Cache to pamięć podręczna przechowująca kopie danych, do których prawdopodobnie będzie potrzebny szybki dostęp. Procesory mają kilka poziomów pamięci cache, na przykład L1, L2 i L3. Cache zmniejsza częstotliwość wolniejszego pobierania danych z RAM.
+
+### Użytkownik:
+Czym różni się RAM od pamięci masowej?
+### ShadowcraftAI:
+RAM jest szybką pamięcią roboczą używaną przez aktualnie działające programy i zwykle traci zawartość po wyłączeniu zasilania. SSD i HDD są pamięcią masową, która zachowuje pliki po wyłączeniu komputera. Pełnią różne funkcje i nie zastępują się bezpośrednio.
+
+### Użytkownik:
+Co to jest płyta główna?
+### ShadowcraftAI:
+Płyta główna to główna płytka obwodu drukowanego komputera. Łączy procesor, pamięć RAM, karty rozszerzeń, dyski i inne urządzenia. Udostępnia też złącza oraz układy komunikacyjne potrzebne do współpracy podzespołów.
+
+### Użytkownik:
+Czym jest BIOS lub UEFI?
+### ShadowcraftAI:
+BIOS i UEFI to oprogramowanie układowe uruchamiane po włączeniu komputera. Inicjalizuje podstawowe podzespoły i rozpoczyna proces uruchamiania systemu operacyjnego. UEFI jest nowocześniejszym następcą tradycyjnego BIOS-u i obsługuje między innymi współczesne metody rozruchu.
+
+### Użytkownik:
+Co robi sterownik urządzenia?
+### ShadowcraftAI:
+Sterownik to oprogramowanie pozwalające systemowi operacyjnemu komunikować się z urządzeniem sprzętowym. Sterowniki obsługują między innymi karty graficzne, drukarki, dźwięk i urządzenia sieciowe. Nieprawidłowy lub nieaktualny sterownik może powodować problemy z działaniem sprzętu.
+
+### Użytkownik:
+Czym jest proces w systemie operacyjnym?
+### ShadowcraftAI:
+Proces to uruchomiona instancja programu wraz z przydzielonymi zasobami, takimi jak pamięć i uchwyty do plików. System operacyjny planuje wykonywanie procesów i kontroluje ich działanie. Jeden program może uruchomić kilka procesów.
+
+### Użytkownik:
+Czym różni się proces od wątku?
+### ShadowcraftAI:
+Proces ma własną przestrzeń adresową i zasoby zarządzane przez system operacyjny. Wątek jest jednostką wykonywania wewnątrz procesu; wątki tego samego procesu zwykle współdzielą jego pamięć. Wątki ułatwiają wykonywanie kilku zadań równolegle lub współbieżnie.
+
+### Użytkownik:
+Co to jest terminal?
+### ShadowcraftAI:
+Terminal to interfejs tekstowy, w którym użytkownik wpisuje polecenia i odczytuje wyniki. Polecenia interpretuje zwykle powłoka, taka jak Bash lub PowerShell. Terminal jest przydatny do automatyzacji, administracji i pracy programistycznej.
+
+### Użytkownik:
+Czym jest komenda ping?
+### ShadowcraftAI:
+Ping to narzędzie diagnostyczne sprawdzające, czy host odpowiada na pakiety ICMP Echo Request. Pokazuje między innymi czas odpowiedzi i utratę pakietów. Brak odpowiedzi nie zawsze oznacza awarię, ponieważ zapora może blokować ICMP.
+
+### Użytkownik:
+Co to jest router?
+### ShadowcraftAI:
+Router przekazuje pakiety między różnymi sieciami, wybierając trasę do ich miejsca docelowego. Domowy router często łączy sieć lokalną z internetem i może zapewniać Wi-Fi, DHCP oraz funkcje zapory. Router i punkt dostępowy Wi-Fi to różne funkcje, choć bywają połączone w jednym urządzeniu.
+
+### Użytkownik:
+Czym różni się Wi-Fi od internetu?
+### ShadowcraftAI:
+Wi-Fi to technologia bezprzewodowego łączenia urządzeń z siecią lokalną. Internet to globalna sieć łącząca wiele sieci. Można mieć połączenie Wi-Fi bez dostępu do internetu, na przykład gdy router działa, ale utracił połączenie z dostawcą.
+
+### Użytkownik:
+Co to jest firewall?
+### ShadowcraftAI:
+Firewall, czyli zapora sieciowa, kontroluje ruch sieciowy według określonych reguł. Może zezwalać na wybrane połączenia i blokować inne. Zapora jest jednym z elementów bezpieczeństwa, ale nie zastępuje aktualizacji, kopii zapasowych ani ostrożności użytkownika.
+
+### Użytkownik:
+Czym jest uwierzytelnianie dwuskładnikowe?
+### ShadowcraftAI:
+Uwierzytelnianie dwuskładnikowe wymaga dwóch różnych rodzajów potwierdzenia tożsamości, na przykład hasła i kodu z aplikacji uwierzytelniającej. Utrudnia przejęcie konta, gdy samo hasło wycieknie. Warto przechowywać kody odzyskiwania w bezpiecznym miejscu.
+
+### Użytkownik:
+Co to jest phishing?
+### ShadowcraftAI:
+Phishing to próba wyłudzenia danych lub nakłonienia użytkownika do niebezpiecznego działania przez podszywanie się pod zaufaną osobę lub usługę. Podejrzane wiadomości mogą zawierać fałszywe linki i pilne prośby. Adres strony i nadawcę należy sprawdzać niezależnie, a nie tylko na podstawie wyglądu wiadomości.
+
+### Użytkownik:
+Dlaczego nie należy publikować tokenów API?
+### ShadowcraftAI:
+Token API jest sekretem, który może pozwalać na korzystanie z usługi w imieniu właściciela. Opublikowanie go może umożliwić innym wykonywanie nieautoryzowanych operacji lub generowanie kosztów. Sekrety należy przechowywać w zmiennych środowiskowych lub prywatnym magazynie, a ujawnione tokeny unieważnić i zastąpić nowymi.
+
+### Użytkownik:
+Czym jest zmienna środowiskowa?
+### ShadowcraftAI:
+Zmienna środowiskowa to wartość udostępniana procesowi przez jego środowisko uruchomieniowe. Program może odczytać ją na przykład przez os.environ w Pythonie. Często przechowuje się w ten sposób konfigurację i sekrety, aby nie wpisywać ich bezpośrednio do kodu.
+
+### Użytkownik:
+Co to jest REST API?
+### ShadowcraftAI:
+REST API to interfejs sieciowy oparty na zasobach i standardowych metodach HTTP. Typowe metody to GET do odczytu, POST do utworzenia lub wykonania operacji, PUT do zastąpienia, PATCH do częściowej zmiany i DELETE do usuwania. Konkretne zachowanie określa dokumentacja danego API.
+
+### Użytkownik:
+Czym jest kod statusu HTTP 404?
+### ShadowcraftAI:
+Kod HTTP 404 oznacza, że serwer nie znalazł zasobu pod wskazanym adresem. Może to wynikać z błędnego URL, usuniętej strony lub nieistniejącej trasy API. Warto sprawdzić ścieżkę i dokumentację usługi.
+
+### Użytkownik:
+Co oznacza kod HTTP 500?
+### ShadowcraftAI:
+Kod HTTP 500 oznacza wewnętrzny błąd serwera. Zwykle wskazuje, że serwer napotkał nieoczekiwany problem podczas obsługi żądania. Szczegóły przyczyny należy szukać w logach serwera, nie w samym kodzie odpowiedzi.
+
+### Użytkownik:
+Czym jest biblioteka programistyczna?
+### ShadowcraftAI:
+Biblioteka to zestaw gotowych funkcji, klas lub modułów, które program może wykorzystać do wykonania określonych zadań. Dzięki bibliotekom nie trzeba pisać wszystkiego od zera. Należy sprawdzać dokumentację, wersję i licencję biblioteki.
+
+### Użytkownik:
+Co to jest framework?
+### ShadowcraftAI:
+Framework to szkielet lub zestaw narzędzi narzucający określoną strukturę tworzenia aplikacji. Dostarcza mechanizmy, które programista rozszerza własnym kodem. Biblioteka zwykle jest wywoływana przez program, a framework często kontroluje główny przepływ działania aplikacji.
+
+### Użytkownik:
+Czym jest programowanie obiektowe?
+### ShadowcraftAI:
+Programowanie obiektowe organizuje kod wokół obiektów łączących dane i zachowania. Klasa opisuje strukturę i możliwości obiektów, a obiekt jest konkretną instancją klasy. Ważne pojęcia to enkapsulacja, dziedziczenie i polimorfizm.
+
+### Użytkownik:
+Co to jest typ danych?
+### ShadowcraftAI:
+Typ danych określa, jaką wartość reprezentuje dana zmienna i jakie operacje są dla niej dostępne. Przykłady to liczby całkowite, liczby zmiennoprzecinkowe, tekst i wartości logiczne. Niektóre języki sprawdzają typy głównie podczas kompilacji, a inne podczas działania programu.
+
+### Użytkownik:
+Czym różni się == od = w programowaniu?
+### ShadowcraftAI:
+W wielu językach znak = służy do przypisania wartości zmiennej, a == porównuje dwie wartości pod kątem równości. Na przykład x = 5 zapisuje 5 w x, a x == 5 sprawdza, czy x ma wartość 5. Szczegóły zależą od języka.
+
+### Użytkownik:
+Co to jest wyjątek w programowaniu?
+### ShadowcraftAI:
+Wyjątek to mechanizm sygnalizowania sytuacji, która zakłóca normalne wykonanie programu. Kod może przechwycić określone wyjątki i odpowiednio zareagować. Nie należy jednak ukrywać wszystkich błędów bez ich obsługi lub zapisania informacji diagnostycznych.
+
+### Użytkownik:
+Co oznacza asynchroniczność?
+### ShadowcraftAI:
+Asynchroniczność pozwala rozpocząć operację, która może potrwać, i kontynuować obsługę innych zadań bez blokowania całego przepływu programu. Jest przydatna przy operacjach sieciowych, wejściu-wyjściu i aplikacjach obsługujących wielu użytkowników. Nie oznacza automatycznie wykonywania obliczeń równolegle.
+
+### Użytkownik:
+Czym jest JSON Web Token?
+### ShadowcraftAI:
+JSON Web Token, czyli JWT, to format tokenu zawierającego zakodowane informacje i podpis lub inny mechanizm zabezpieczenia. Często służy do przekazywania informacji o uwierzytelnieniu. Zakodowana zawartość nie musi być zaszyfrowana, dlatego nie należy umieszczać w niej poufnych danych.
+
+### Użytkownik:
+Co to jest uczenie przez wzmacnianie?
+### ShadowcraftAI:
+Uczenie przez wzmacnianie polega na uczeniu agenta podejmowania decyzji przez interakcję ze środowiskiem. Agent otrzymuje nagrody lub kary i uczy się strategii maksymalizującej długoterminową nagrodę. Przykładowe zastosowania obejmują gry, robotykę i optymalizację sterowania.
+
+### Użytkownik:
+Czym jest embedding?
+### ShadowcraftAI:
+Embedding to wektor liczb reprezentujący obiekt, na przykład słowo, token, obraz lub użytkownika. W modelach językowych embeddingi pozwalają reprezentować tokeny w przestrzeni, w której model może uczyć się relacji między nimi. Podobne znaczeniowo elementy mogą mieć zbliżone reprezentacje, zależnie od treningu.
+
+### Użytkownik:
+Co to jest RAG?
+### ShadowcraftAI:
+RAG, czyli Retrieval-Augmented Generation, łączy wyszukiwanie informacji z generowaniem odpowiedzi przez model. Najpierw system wyszukuje pasujące fragmenty dokumentów, a następnie przekazuje je modelowi jako kontekst. Może to poprawić aktualność i oparcie odpowiedzi na źródłach, ale jakość zależy od wyszukiwania i modelu.
+
+### Użytkownik:
+Czym różni się baza wiedzy od modelu językowego?
+### ShadowcraftAI:
+Baza wiedzy przechowuje jawne informacje, dokumenty lub pary pytań i odpowiedzi, które można wyszukiwać. Model językowy ma parametry wyuczone podczas treningu i generuje tekst na podstawie wzorców. System może łączyć oba podejścia, ale wyszukanie gotowej odpowiedzi nie jest tym samym co samodzielne rozumowanie modelu.
+
+### Użytkownik:
+Jak sprawdzić, czy model naprawdę się poprawił?
+### ShadowcraftAI:
+Przygotuj stały zestaw testowy z pytaniami, których model nie używał podczas treningu. Oceniaj poprawność, trafność, jasność, odmowę zgadywania i czas odpowiedzi. Porównuj nową wersję z poprzednią na tych samych testach i zapisuj wyniki.
+
+### Użytkownik:
+Co to jest zbiór walidacyjny?
+### ShadowcraftAI:
+Zbiór walidacyjny to część danych używana podczas opracowywania modelu do porównywania ustawień i monitorowania jakości. Nie powinien być traktowany jak niezależny końcowy test, jeśli wielokrotnie dostraja się do niego model. Do końcowej oceny warto zachować osobny zbiór testowy.
+
+### Użytkownik:
+Dlaczego duplikaty w danych są problemem?
+### ShadowcraftAI:
+Duplikaty mogą nadmiernie zwiększać wpływ tych samych przykładów i zniekształcać ocenę jakości. Jeśli identyczne lub bardzo podobne treści trafią do treningu i testu, wynik testowy może być sztucznie zawyżony. Warto wykrywać dokładne i przybliżone duplikaty.
+
+### Użytkownik:
+Co to jest licencja open source?
+### ShadowcraftAI:
+Licencja open source określa warunki używania, modyfikowania i rozpowszechniania kodu. Różne licencje nakładają różne obowiązki, na przykład zachowanie informacji o autorach lub udostępnienie zmian na tych samych warunkach. Przed użyciem kodu w projekcie należy przeczytać jego licencję.
+
+### Użytkownik:
+Czym jest kopia zapasowa?
+### ShadowcraftAI:
+Kopia zapasowa to dodatkowa kopia danych przechowywana po to, aby można je było odzyskać po awarii, pomyłce lub utracie urządzenia. Dobra strategia obejmuje więcej niż jedną kopię, różne nośniki i okresowe sprawdzanie, czy odtworzenie działa.
+
+### Użytkownik:
+Co to jest wirtualna maszyna?
+### ShadowcraftAI:
+Maszyna wirtualna to programowo emulowany komputer działający na fizycznym hoście. Może mieć własny system operacyjny, wirtualny dysk i przydzielone zasoby. Ułatwia testowanie różnych systemów i izolowanie środowisk.
+
+### Użytkownik:
+Czym jest kontener?
+### ShadowcraftAI:
+Kontener to odizolowane środowisko uruchamiania aplikacji, które współdzieli jądro systemu gospodarza. Zwykle zawiera aplikację i jej zależności, co ułatwia przenoszenie między środowiskami. Kontener nie jest tym samym co pełna maszyna wirtualna.
+
+### Użytkownik:
+Co to jest Docker?
+### ShadowcraftAI:
+Docker to popularna platforma do budowania, uruchamiania i zarządzania kontenerami. Obraz opisuje środowisko aplikacji, a kontener jest uruchomioną instancją obrazu. Docker ułatwia powtarzalne wdrażanie aplikacji wraz z zależnościami.
+
+### Użytkownik:
+Czym jest chmura obliczeniowa?
+### ShadowcraftAI:
+Chmura obliczeniowa udostępnia przez sieć zasoby takie jak serwery, bazy danych, pamięć masowa i narzędzia analityczne. Użytkownik może skalować zasoby zależnie od potrzeb i płacić zgodnie z ofertą dostawcy. Trzeba uwzględniać koszty, bezpieczeństwo i zależność od dostawcy.
+
+### Użytkownik:
+Co to jest opóźnienie sieciowe?
+### ShadowcraftAI:
+Opóźnienie sieciowe to czas potrzebny na przesłanie danych między punktami sieci. Często mierzy się je w milisekundach. Wpływają na nie odległość, przeciążenie, jakość łącza, routing i czas przetwarzania po drodze.
+
+### Użytkownik:
+Czym jest przepustowość?
+### ShadowcraftAI:
+Przepustowość opisuje ilość danych, którą można przesłać w określonym czasie. Często wyraża się ją w bitach na sekundę. Wysoka przepustowość nie gwarantuje niskiego opóźnienia, ponieważ są to różne cechy połączenia.
+
+### Użytkownik:
+Jak działa GPS?
+### ShadowcraftAI:
+GPS określa pozycję odbiornika na podstawie sygnałów radiowych z satelitów nawigacyjnych. Odbiornik mierzy czas dotarcia sygnałów z kilku satelitów i oblicza swoje położenie oraz zwykle błąd zegara. Dokładność zależy między innymi od warunków odbioru i przeszkód.
+
+### Użytkownik:
+Co to jest Bluetooth?
+### ShadowcraftAI:
+Bluetooth to standard komunikacji bezprzewodowej na krótkim dystansie. Umożliwia łączenie między innymi słuchawek, klawiatur, kontrolerów i telefonów. W zależności od wersji i trybu obsługuje różne szybkości, zasięgi i zużycie energii.
+
+### Użytkownik:
+Czym jest rzeczywistość rozszerzona?
+### ShadowcraftAI:
+Rzeczywistość rozszerzona, czyli AR, nakłada cyfrowe elementy na obraz lub widok świata rzeczywistego. Może wykorzystywać kamerę, czujniki ruchu, śledzenie położenia i wyświetlacz. Przykładem są okulary pokazujące na ekranie informacje o otoczeniu.
+
+### Użytkownik:
+Czym różni się AR od VR?
+### ShadowcraftAI:
+AR dodaje cyfrowe elementy do widoku rzeczywistego świata. VR przenosi użytkownika do w pełni wirtualnego środowiska, zwykle przez zestaw słuchawkowy zasłaniający otoczenie. Istnieją też rozwiązania rzeczywistości mieszanej łączące elementy obu podejść.
+
+### Użytkownik:
+Co to jest sensor?
+### ShadowcraftAI:
+Sensor, czyli czujnik, mierzy określoną właściwość otoczenia lub urządzenia i zamienia ją na sygnał możliwy do przetworzenia. Przykładami są akcelerometr, żyroskop, czujnik światła, temperatury i zbliżeniowy.
+
+### Użytkownik:
+Jak działa akcelerometr?
+### ShadowcraftAI:
+Akcelerometr mierzy przyspieszenie, w tym wpływ grawitacji na urządzenie. Telefon może używać go do wykrywania przechylenia, obrotu i ruchu. Sam akcelerometr nie mierzy bezpośrednio położenia, a dokładne śledzenie ruchu wymaga łączenia danych z innymi czujnikami.
+
+### Użytkownik:
+Czym jest sztuczna inteligencja?
+### ShadowcraftAI:
+Sztuczna inteligencja to dziedzina informatyki zajmująca się tworzeniem systemów wykonujących zadania wymagające zwykle określonych zdolności poznawczych, takich jak rozpoznawanie wzorców, planowanie, rozumienie języka lub podejmowanie decyzji. Różne systemy AI mają bardzo różne możliwości i ograniczenia.
+
+### Użytkownik:
+Czym jest model językowy?
+### ShadowcraftAI:
+Model językowy to system uczony zależności w tekście, który może między innymi przewidywać kolejne tokeny. Duże modele językowe są trenowane na dużych zbiorach danych i mogą wykonywać wiele zadań językowych. Ich płynne odpowiedzi nie gwarantują prawdziwości informacji.
+
+### Użytkownik:
+Co to jest prompt?
+### ShadowcraftAI:
+Prompt to instrukcja lub wiadomość wejściowa przekazana modelowi AI. Może określać zadanie, kontekst, format odpowiedzi i ograniczenia. Jasny prompt pomaga sprecyzować oczekiwany rezultat, ale nie gwarantuje poprawności odpowiedzi.
+
+### Użytkownik:
+Czym jest multimodalna sztuczna inteligencja?
+### ShadowcraftAI:
+Multimodalna AI przetwarza lub łączy więcej niż jeden rodzaj danych, na przykład tekst, obraz, dźwięk i wideo. Dzięki temu może wykonywać zadania takie jak opisywanie zdjęć, rozpoznawanie mowy i odpowiadanie na pytania o materiały wizualne.
+
+### Użytkownik:
+Co to jest fine-tuning?
+### ShadowcraftAI:
+Fine-tuning, czyli dostrajanie, to dalszy trening wcześniej wytrenowanego modelu na wybranym zbiorze danych. Może dostosować styl lub zachowanie modelu do konkretnego zadania. Wymaga dobrych danych i testów, aby uniknąć przeuczenia lub pogorszenia innych umiejętności.
+
+### Użytkownik:
+Czy dodanie większej liczby pytań do bazy oznacza, że model się nauczył?
+### ShadowcraftAI:
+Nie zawsze. W systemie opartym na wyszukiwaniu dodanie pytania i odpowiedzi powiększa bazę, z której system może pobierać gotowe treści. To nie jest to samo co trening parametrów sieci neuronowej. Warto jasno rozróżniać aktualizację bazy wiedzy od uczenia modelu.
+
+### Użytkownik:
+Jak rozpoznać wiarygodne źródło informacji?
+### ShadowcraftAI:
+Sprawdź autora, datę publikacji, źródła danych, metodologię i to, czy inne niezależne wiarygodne źródła potwierdzają informację. W tematach naukowych warto szukać publikacji i dokumentacji instytucji. Sam profesjonalny wygląd strony nie dowodzi jej wiarygodności.
+
+### Użytkownik:
+Co to jest metoda naukowa?
+### ShadowcraftAI:
+Metoda naukowa to uporządkowany sposób badania pytań o świat. Obejmuje obserwację, formułowanie hipotezy, projektowanie testu, zbieranie danych, analizę wyników i możliwość powtórzenia badania. Wnioski powinny uwzględniać ograniczenia danych.
+
+### Użytkownik:
+Czym jest hipoteza?
+### ShadowcraftAI:
+Hipoteza to sprawdzalne przypuszczenie dotyczące zjawiska lub zależności. Powinna prowadzić do przewidywań, które można porównać z obserwacjami lub eksperymentem. Hipoteza może zostać poparta albo odrzucona przez wyniki badań.
+
+### Użytkownik:
+Co to jest recykling?
+### ShadowcraftAI:
+Recykling to przetwarzanie zużytych materiałów lub odpadów w celu ponownego wykorzystania surowców. Może ograniczać zapotrzebowanie na surowce pierwotne i ilość odpadów, ale skuteczność zależy od rodzaju materiału, jakości sortowania i procesu przetwarzania.
+
+### Użytkownik:
+Czym jest inflacja?
+### ShadowcraftAI:
+Inflacja to wzrost ogólnego poziomu cen dóbr i usług w gospodarce w określonym czasie. Oznacza, że za tę samą kwotę można zwykle kupić mniej niż wcześniej. Mierzy się ją między innymi za pomocą wskaźników cen konsumpcyjnych.
+
+### Użytkownik:
+Co to jest demokracja?
+### ShadowcraftAI:
+Demokracja to system rządów, w którym władza polityczna zależy od obywateli, bezpośrednio lub przez wybranych przedstawicieli. Ważnymi elementami są wolne wybory, rządy prawa, prawa obywatelskie i możliwość pokojowej zmiany władzy. Konkretne instytucje różnią się między państwami.
+
+### Użytkownik:
+Czym jest Unia Europejska?
+### ShadowcraftAI:
+Unia Europejska to wspólnota polityczna i gospodarcza państw europejskich, które współpracują na podstawie wspólnych traktatów. Obejmuje między innymi wspólny rynek, instytucje unijne i wspólne obszary polityki. Nie wszystkie państwa UE używają euro.
+
+### Użytkownik:
+Co to jest mapa?
+### ShadowcraftAI:
+Mapa to graficzne przedstawienie całej powierzchni Ziemi lub jej fragmentu, albo innego obszaru. Zawiera symbole, skalę i często legendę, które pomagają interpretować odległości, kierunki i obiekty. Rodzaj mapy zależy od jej celu.
+
+### Użytkownik:
+Jak działa wyszukiwarka internetowa?
+### ShadowcraftAI:
+Wyszukiwarka zbiera lub odkrywa strony internetowe, analizuje ich treść i zapisuje informacje w indeksie. Po wpisaniu zapytania wyszukuje pasujące strony i porządkuje wyniki według wielu sygnałów. Wyniki mogą być niepełne lub nieaktualne, dlatego warto oceniać źródła.
+
+### Użytkownik:
+Co to jest dostępność cyfrowa?
+### ShadowcraftAI:
+Dostępność cyfrowa oznacza projektowanie stron, aplikacji i treści tak, aby mogły z nich korzystać osoby o różnych potrzebach i sposobach interakcji. Pomagają między innymi czytelny kontrast, obsługa klawiaturą, napisy, tekst alternatywny i logiczna struktura.
+
+### Użytkownik:
+Dlaczego warto dokumentować kod?
+### ShadowcraftAI:
+Dokumentacja wyjaśnia, do czego służy kod, jak go uruchomić, skonfigurować i testować. Ułatwia utrzymanie projektu, współpracę i diagnozowanie problemów. Dobra dokumentacja opisuje również ograniczenia i znane błędy.
