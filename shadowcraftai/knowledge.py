@@ -1,7 +1,7 @@
-"""Retrieval-based answer engine for ShadowcraftAI 0.8.
+"""Retrieval-based answer engine for ShadowcraftAI 0.9.
 
-This is curated retrieval QA, not a generative LLM. The small Transformer
-remains a separate training experiment until it passes proper evaluations.
+Curated retrieval QA with multiple knowledge packs. This is not a generative LLM:
+the system retrieves the closest supported answer and should admit uncertainty.
 """
 from __future__ import annotations
 
@@ -10,7 +10,8 @@ import unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
-CORPUS_PATH = Path("data/tiny_corpus.txt")
+DATA_DIR = Path("data")
+CORPUS_PATH = DATA_DIR / "tiny_corpus.txt"
 STOP = {
     "a", "aby", "ale", "bo", "czy", "do", "dla", "i", "jak", "jaka", "jaki",
     "jakie", "jest", "jestem", "mi", "na", "nad", "nie", "o", "od", "oraz",
@@ -19,13 +20,13 @@ STOP = {
     "ta", "te", "proszę", "powiedz", "wyjaśnij", "opowiedz", "możesz",
 }
 EXTRA_QA = [
-    ("Jakim modelem AI jesteś?", "Jestem ShadowcraftAI — eksperymentalnym projektem AI rozwijanym od podstaw. W wersji 0.8 rozmowa korzysta z bazy wiedzy i dopasowania pytań. Mały Transformer jest osobnym eksperymentem i nie jest jeszcze silnikiem rozmowy."),
-    ("Kim jesteś?", "Jestem ShadowcraftAI, eksperymentalnym asystentem rozwijanym w ramach własnego projektu. Korzystam z ograniczonej bazy wiedzy, pamięci bieżącej sesji i API wspólnego dla różnych urządzeń."),
-    ("Cześć", "Cześć! Jestem ShadowcraftAI. Mogę pomóc w podstawowych tematach technologii, komputerów, programowania i działania AI."),
+    ("Jakim modelem AI jesteś?", "Jestem ShadowcraftAI — eksperymentalnym projektem AI rozwijanym od podstaw. W wersji 0.9 rozmowa korzysta z bazy wiedzy i dopasowania pytań. Mały Transformer jest osobnym eksperymentem i nie jest jeszcze silnikiem rozmowy."),
+    ("Kim jesteś?", "Jestem ShadowcraftAI, eksperymentalnym asystentem rozwijanym w ramach własnego projektu. Korzystam z bazy wiedzy, pamięci bieżącej sesji i API wspólnego dla różnych urządzeń."),
+    ("Cześć", "Cześć! Jestem ShadowcraftAI. Mogę pomóc w podstawowych tematach technologii, komputerów, programowania, nauki i działania AI."),
     ("Hej", "Hej! Co chcesz wiedzieć?"),
     ("Czy jesteś inteligentny?", "Jeszcze nie w takim sensie jak zaawansowane modele językowe. Obecnie wyszukuję odpowiedzi w bazie wiedzy i korzystam z ograniczonego kontekstu rozmowy. Nie mam jeszcze ogólnego rozumowania."),
-    ("Co potrafisz?", "Potrafię odpowiadać na część pytań z bazy wiedzy, zapamiętywać historię bieżącej sesji i udostępniać wspólny interfejs API dla aplikacji, takich jak bot Discord i okulary AR."),
-    ("Jak działa ShadowcraftAI?", "ShadowcraftAI 0.8 ma silnik wyszukiwania odpowiedzi, bazę wiedzy, pamięć historii sesji i API HTTP. Transformer trenowany od zera pozostaje oddzielnym eksperymentem."),
+    ("Co potrafisz?", "Potrafię odpowiadać na pytania z bazy wiedzy, zapamiętywać historię bieżącej sesji i udostępniać wspólny interfejs API dla aplikacji, takich jak bot Discord i okulary AR."),
+    ("Jak działa ShadowcraftAI?", "ShadowcraftAI 0.9 ma silnik wyszukiwania odpowiedzi, rozszerzalną bazę wiedzy, pamięć historii sesji i API HTTP. Transformer trenowany od zera pozostaje oddzielnym eksperymentem."),
     ("Dlaczego nie znasz odpowiedzi?", "Moja baza wiedzy jest ograniczona. Jeśli nie znajduję wystarczająco dobrego dopasowania, wolę przyznać, że nie wiem, niż zgadywać."),
     ("Dziękuję", "Nie ma za co!"),
     ("Dzięki", "Nie ma za co!"),
@@ -57,21 +58,36 @@ def _char_ngrams(text: str) -> set[str]:
     return {compact[i:i + 3] for i in range(len(compact) - 2)}
 
 
+def _read_qa_file(path: Path):
+    if not path.exists():
+        return []
+    text = path.read_text(encoding="utf-8")
+    pattern = r"### Użytkownik:\s*(.*?)\s*### ShadowcraftAI:\s*(.*?)(?=\n### Użytkownik:|\Z)"
+    pairs = []
+    for question, answer in re.findall(pattern, text, flags=re.S):
+        question, answer = question.strip(), answer.strip()
+        if question and answer:
+            pairs.append((question, answer))
+    return pairs
+
+
 def _load_pairs():
     pairs = list(EXTRA_QA)
-    if CORPUS_PATH.exists():
-        text = CORPUS_PATH.read_text(encoding="utf-8")
-        pattern = r"### Użytkownik:\s*(.*?)\s*### ShadowcraftAI:\s*(.*?)(?=\n### Użytkownik:|\Z)"
-        for question, answer in re.findall(pattern, text, flags=re.S):
-            question, answer = question.strip(), answer.strip()
-            if question and answer:
-                pairs.append((question, answer))
+
+    # Load the original corpus and every numbered knowledge pack.
+    paths = [CORPUS_PATH]
+    paths.extend(sorted(DATA_DIR.glob("knowledge_pack_*.txt")))
+    for path in paths:
+        pairs.extend(_read_qa_file(path))
+
     # Dynamically include examples added from the panel or API.
     try:
         from .storage import get_knowledge
         pairs.extend(get_knowledge())
     except Exception:
         pass
+
+    # Keep the first answer for duplicate normalized questions.
     unique = {}
     for question, answer in pairs:
         unique.setdefault(_normalize(question), (question, answer))
@@ -104,8 +120,6 @@ def answer_question(question: str) -> tuple[str, float, str]:
         kgrams = _char_ngrams(known_question)
         gram_score = len(qgrams & kgrams) / len(qgrams | kgrams) if qgrams and kgrams else 0.0
         sequence = SequenceMatcher(None, qnorm, knorm).ratio()
-        # Require meaningful keyword overlap; character similarity alone must
-        # not make unrelated questions look relevant.
         score = 0.58 * coverage + 0.22 * jaccard + 0.12 * gram_score + 0.08 * sequence
         if best is None or score > best[0]:
             if best is not None:
