@@ -10,7 +10,7 @@ st.caption("Wersja 0.7 — odpowiedzi oparte na bazie wiedzy, bez losowego bełk
 checkpoint = Path("checkpoints/shadowcraftai.pt")
 left, right = st.columns(2)
 with left:
-    st.metric("Silnik rozmowy", "Knowledge RAG")
+    st.metric("Silnik rozmowy", "Retrieval QA")
 with right:
     st.metric("Transformer", "Wytrenowany" if checkpoint.exists() else "Eksperymentalny")
 
